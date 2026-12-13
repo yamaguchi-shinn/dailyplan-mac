@@ -1,0 +1,658 @@
+{
+  "schemaVersion": 1,
+  "timezone": "Asia/Tokyo",
+  "updatedAt": "2026-10-15",
+  "projects": [
+    {
+      "id": "architecture",
+      "title": "网站开发与软件架构",
+      "goal": "Sample goal: learn how a website is built"
+    },
+    {
+      "id": "jp",
+      "title": "日语",
+      "goal": "Sample goal: practice a language"
+    },
+    {
+      "id": "en",
+      "title": "英语",
+      "goal": "Sample goal: practice a language"
+    },
+    {
+      "id": "movement",
+      "title": "运动",
+      "goal": "Sample goal: stay active"
+    },
+    {
+      "id": "life",
+      "title": "日常生活",
+      "goal": "Sample goal: daily routine"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "architecture-202610-15",
+      "projectId": "architecture",
+      "date": "2026-10-15",
+      "title": "架构 · 网站整体构成",
+      "startTime": "20:30",
+      "durationMinutes": 45,
+      "status": "scheduled",
+      "contentStatus": "ready",
+      "details": {
+        "summary": "",
+        "steps": [],
+        "materials": [],
+        "exercise": "",
+        "completionCriteria": "",
+        "notes": []
+      }
+    },
+    {
+      "id": "architecture-202610-16",
+      "projectId": "architecture",
+      "date": "2026-10-16",
+      "title": "架构 · 前端的职责",
+      "startTime": "20:30",
+      "durationMinutes": 45,
+      "status": "scheduled",
+      "contentStatus": "ready",
+      "details": {
+        "summary": "",
+        "steps": [],
+        "materials": [],
+        "exercise": "",
+        "completionCriteria": "",
+        "notes": []
+      }
+    },
+    {
+      "id": "architecture-202610-17",
+      "projectId": "architecture",
+      "date": "2026-10-17",
+      "title": "架构 · 网络与域名",
+      "startTime": "20:30",
+      "durationMinutes": 45,
+      "status": "scheduled",
+      "contentStatus": "ready",
+      "details": {
+        "summary": "",
+        "steps": [],
+        "materials": [],
+        "exercise": "",
+        "completionCriteria": "",
+        "notes": []
+      }
+    },
+    {
+      "id": "architecture-202610-18",
+      "projectId": "architecture",
+      "date": "2026-10-18",
+      "title": "架构 · 复习①",
+      "startTime": "20:30",
+      "durationMinutes": 20,
+      "status": "scheduled",
+      "contentStatus": "ready",
+      "details": {
+        "summary": "",
+        "steps": [],
+        "materials": [],
+        "exercise": "",
+        "completionCriteria": "",
+        "notes": []
+      }
+    },
+    {
+      "id": "architecture-202610-19",
+      "projectId": "architecture",
+      "date": "2026-10-19",
+      "title": "架构 · 后端与API",
+      "startTime": "20:30",
+      "durationMinutes": 45,
+      "status": "scheduled",
+      "contentStatus": "ready",
+      "details": {
+        "summary": "",
+        "steps": [],
+        "materials": [],
+        "exercise": "",
+        "completionCriteria": "",
+        "notes": []
+      }
+    },
+    {
+      "id": "architecture-202610-20",
+      "projectId": "architecture",
+      "date": "2026-10-20",
+      "title": "架构 · 数据保存与同步",
+      "startTime": "20:30",
+      "durationMinutes": 45,
+      "status": "scheduled",
+      "contentStatus": "ready",
+      "details": {
+        "summary": "",
+        "steps": [],
+        "materials": [],
+        "exercise": "",
+        "completionCriteria": "",
+        "notes": []
+      }
+    },
+    {
+      "id": "architecture-202610-21",
+      "projectId": "architecture",
+      "date": "2026-10-21",
+      "title": "架构 · 认证与权限",
+      "startTime": "20:30",
+      "durationMinutes": 45,
+      "status": "scheduled",
+      "contentStatus": "ready",
+      "details": {
+        "summary": "",
+        "steps": [],
+        "materials": [],
+        "exercise": "",
+        "completionCriteria": "",
+        "notes": []
+      }
+    },
+    {
+      "id": "architecture-202610-22",
+      "projectId": "architecture",
+      "date": "2026-10-22",
+      "title": "架构 · 复习②",
+      "startTime": "20:30",
+      "durationMinutes": 20,
+      "status": "scheduled",
+      "contentStatus": "ready",
+      "details": {
+        "summary": "",
+        "steps": [],
+        "materials": [],
+        "exercise": "",
+        "completionCriteria": "",
+        "notes": []
+      }
+    },
+    {
+      "id": "architecture-202610-23",
+      "projectId": "architecture",
+      "date": "2026-10-23",
+      "title": "架构 · 托管与部署",
+      "startTime": "20:30",
+      "durationMinutes": 45,
+      "status": "scheduled",
+      "contentStatus": "ready",
+      "details": {
+        "summary": "",
+        "steps": [],
+        "materials": [],
+        "exercise": "",
+        "completionCriteria": "",
+        "notes": []
+      }
+    },
+    {
+      "id": "architecture-202610-24",
+      "projectId": "architecture",
+      "date": "2026-10-24",
+      "title": "架构 · 配置与外部服务",
+      "startTime": "20:30",
+      "durationMinutes": 45,
+      "status": "scheduled",
+      "contentStatus": "ready",
+      "details": {
+        "summary": "",
+        "steps": [],
+        "materials": [],
+        "exercise": "",
+        "completionCriteria": "",
+        "notes": []
+      }
+    },
+    {
+      "id": "architecture-202610-25",
+      "projectId": "architecture",
+      "date": "2026-10-25",
+      "title": "架构 · 复习／预备日",
+      "startTime": "20:30",
+      "durationMinutes": 20,
+      "status": "scheduled",
+      "contentStatus": "ready",
+      "details": {
+        "summary": "",
+        "steps": [],
+        "materials": [],
+        "exercise": "",
+        "completionCriteria": "",
+        "notes": []
+      }
+    },
+    {
+      "id": "architecture-202610-26",
+      "projectId": "architecture",
+      "date": "2026-10-26",
+      "title": "架构 · 代码管理与发布",
+      "startTime": "20:30",
+      "durationMinutes": 45,
+      "status": "scheduled",
+      "contentStatus": "ready",
+      "details": {
+        "summary": "",
+        "steps": [],
+        "materials": [],
+        "exercise": "",
+        "completionCriteria": "",
+        "notes": []
+      }
+    },
+    {
+      "id": "architecture-202610-27",
+      "projectId": "architecture",
+      "date": "2026-10-27",
+      "title": "架构 · 设计与运维基础",
+      "startTime": "20:30",
+      "durationMinutes": 45,
+      "status": "scheduled",
+      "contentStatus": "ready",
+      "details": {
+        "summary": "",
+        "steps": [],
+        "materials": [],
+        "exercise": "",
+        "completionCriteria": "",
+        "notes": []
+      }
+    },
+    {
+      "id": "architecture-202610-28",
+      "projectId": "architecture",
+      "date": "2026-10-28",
+      "title": "架构 · 结构比较与WordPress",
+      "startTime": "20:30",
+      "durationMinutes": 45,
+      "status": "scheduled",
+      "contentStatus": "ready",
+      "details": {
+        "summary": "",
+        "steps": [],
+        "materials": [],
+        "exercise": "",
+        "completionCriteria": "",
+        "notes": []
+      }
+    },
+    {
+      "id": "architecture-202610-29",
+      "projectId": "architecture",
+      "date": "2026-10-29",
+      "title": "架构 · 实践网站需求",
+      "startTime": "20:30",
+      "durationMinutes": 45,
+      "status": "scheduled",
+      "contentStatus": "ready",
+      "details": {
+        "summary": "",
+        "steps": [],
+        "materials": [],
+        "exercise": "",
+        "completionCriteria": "",
+        "notes": []
+      }
+    },
+    {
+      "id": "architecture-202610-30",
+      "projectId": "architecture",
+      "date": "2026-10-30",
+      "title": "架构 · 架构图与技术选择",
+      "startTime": "20:30",
+      "durationMinutes": 45,
+      "status": "scheduled",
+      "contentStatus": "ready",
+      "details": {
+        "summary": "",
+        "steps": [],
+        "materials": [],
+        "exercise": "",
+        "completionCriteria": "",
+        "notes": []
+      }
+    },
+    {
+      "id": "architecture-202610-31",
+      "projectId": "architecture",
+      "date": "2026-10-31",
+      "title": "架构 · 月末复盘",
+      "startTime": "20:30",
+      "durationMinutes": 20,
+      "status": "scheduled",
+      "contentStatus": "ready",
+      "details": {
+        "summary": "",
+        "steps": [],
+        "materials": [],
+        "exercise": "",
+        "completionCriteria": "",
+        "notes": []
+      }
+    }
+  ],
+  "recurringTasks": [
+    {
+      "id": "jp-ordinary",
+      "projectId": "jp",
+      "title": "日语 · 演讲与复述（材料待选）",
+      "weekdays": [
+        1,
+        2,
+        5
+      ],
+      "startDate": "2026-10-15",
+      "endDate": "2026-10-31",
+      "startTime": "16:30",
+      "durationMinutes": 35,
+      "details": {
+        "summary": "",
+        "steps": [],
+        "materials": [],
+        "exercise": "",
+        "completionCriteria": "",
+        "notes": []
+      },
+      "contentStatus": "material_pending",
+      "status": "scheduled"
+    },
+    {
+      "id": "jp-b",
+      "projectId": "jp",
+      "title": "日语 · 演讲与复述（材料待选）",
+      "weekdays": [
+        3,
+        4
+      ],
+      "startDate": "2026-10-15",
+      "endDate": "2026-10-31",
+      "startTime": null,
+      "durationMinutes": 35,
+      "details": {
+        "summary": "",
+        "steps": [],
+        "materials": [],
+        "exercise": "",
+        "completionCriteria": "",
+        "notes": []
+      },
+      "contentStatus": "material_pending",
+      "status": "scheduled"
+    },
+    {
+      "id": "jp-weekend",
+      "projectId": "jp",
+      "title": "日语 · 演讲与复述（材料待选）",
+      "weekdays": [
+        6,
+        7
+      ],
+      "startDate": "2026-10-15",
+      "endDate": "2026-10-31",
+      "startTime": null,
+      "durationMinutes": 35,
+      "details": {
+        "summary": "",
+        "steps": [],
+        "materials": [],
+        "exercise": "",
+        "completionCriteria": "",
+        "notes": []
+      },
+      "contentStatus": "material_pending",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-ordinary",
+      "projectId": "en",
+      "title": "英语 · 日常对话（材料待选）",
+      "weekdays": [
+        1,
+        2,
+        5
+      ],
+      "startDate": "2026-10-15",
+      "endDate": "2026-10-31",
+      "startTime": "17:10",
+      "durationMinutes": 25,
+      "details": {
+        "summary": "",
+        "steps": [],
+        "materials": [],
+        "exercise": "",
+        "completionCriteria": "",
+        "notes": []
+      },
+      "contentStatus": "material_pending",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-b",
+      "projectId": "en",
+      "title": "英语 · 日常对话（材料待选）",
+      "weekdays": [
+        3,
+        4
+      ],
+      "startDate": "2026-10-15",
+      "endDate": "2026-10-31",
+      "startTime": null,
+      "durationMinutes": 25,
+      "details": {
+        "summary": "",
+        "steps": [],
+        "materials": [],
+        "exercise": "",
+        "completionCriteria": "",
+        "notes": []
+      },
+      "contentStatus": "material_pending",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-weekend",
+      "projectId": "en",
+      "title": "英语 · 日常对话（材料待选）",
+      "weekdays": [
+        6,
+        7
+      ],
+      "startDate": "2026-10-15",
+      "endDate": "2026-10-31",
+      "startTime": null,
+      "durationMinutes": 25,
+      "details": {
+        "summary": "",
+        "steps": [],
+        "materials": [],
+        "exercise": "",
+        "completionCriteria": "",
+        "notes": []
+      },
+      "contentStatus": "material_pending",
+      "status": "scheduled"
+    },
+    {
+      "id": "strength",
+      "projectId": "movement",
+      "title": "全身力量＋腹部",
+      "weekdays": [
+        1,
+        5
+      ],
+      "startDate": "2026-10-16",
+      "endDate": "2026-10-22",
+      "startTime": "17:45",
+      "durationMinutes": 25,
+      "details": {
+        "summary": "Sample exercise.",
+        "steps": [
+          "Sample step 1",
+          "Sample step 2"
+        ],
+        "materials": [],
+        "exercise": "",
+        "completionCriteria": "Sample completion criteria",
+        "notes": []
+      },
+      "contentStatus": "ready",
+      "status": "scheduled"
+    },
+    {
+      "id": "walk-tuesday",
+      "projectId": "movement",
+      "title": "快走或跑走交替",
+      "weekdays": [
+        2
+      ],
+      "startDate": "2026-10-16",
+      "endDate": "2026-10-22",
+      "startTime": "17:45",
+      "durationMinutes": 25,
+      "details": {
+        "summary": "Sample exercise.",
+        "steps": [],
+        "materials": [],
+        "exercise": "",
+        "completionCriteria": "Sample completion criteria",
+        "notes": []
+      },
+      "contentStatus": "ready",
+      "status": "scheduled"
+    },
+    {
+      "id": "walk-saturday",
+      "projectId": "movement",
+      "title": "快走或跑走交替",
+      "weekdays": [
+        6
+      ],
+      "startDate": "2026-10-16",
+      "endDate": "2026-10-22",
+      "startTime": "16:30",
+      "durationMinutes": 25,
+      "details": {
+        "summary": "Sample exercise.",
+        "steps": [],
+        "materials": [],
+        "exercise": "",
+        "completionCriteria": "Sample completion criteria",
+        "notes": []
+      },
+      "contentStatus": "ready",
+      "status": "scheduled"
+    },
+    {
+      "id": "recovery",
+      "projectId": "movement",
+      "title": "轻松步行或八段锦",
+      "weekdays": [
+        7
+      ],
+      "startDate": "2026-10-16",
+      "endDate": "2026-10-22",
+      "startTime": "16:30",
+      "durationMinutes": 15,
+      "details": {
+        "summary": "Sample exercise.",
+        "steps": [],
+        "materials": [],
+        "exercise": "",
+        "completionCriteria": "Sample completion criteria",
+        "notes": []
+      },
+      "contentStatus": "ready",
+      "status": "scheduled"
+    },
+    {
+      "id": "food",
+      "projectId": "life",
+      "title": "Sample routine A",
+      "weekdays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "startDate": "2026-10-15",
+      "endDate": "2026-10-31",
+      "startTime": null,
+      "durationMinutes": null,
+      "details": {
+        "summary": "",
+        "steps": [],
+        "materials": [],
+        "exercise": "",
+        "completionCriteria": "",
+        "notes": []
+      },
+      "contentStatus": "ready",
+      "status": "scheduled"
+    },
+    {
+      "id": "close",
+      "projectId": "life",
+      "title": "Sample routine B",
+      "weekdays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "startDate": "2026-10-15",
+      "endDate": "2026-10-31",
+      "startTime": "23:00",
+      "durationMinutes": null,
+      "details": {
+        "summary": "",
+        "steps": [],
+        "materials": [],
+        "exercise": "",
+        "completionCriteria": "",
+        "notes": []
+      },
+      "contentStatus": "ready",
+      "status": "scheduled"
+    },
+    {
+      "id": "phone",
+      "projectId": "life",
+      "title": "Sample routine C",
+      "weekdays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "startDate": "2026-10-15",
+      "endDate": "2026-10-31",
+      "startTime": "23:15",
+      "durationMinutes": null,
+      "details": {
+        "summary": "",
+        "steps": [],
+        "materials": [],
+        "exercise": "",
+        "completionCriteria": "",
+        "notes": []
+      },
+      "contentStatus": "ready",
+      "status": "cancelled"
+    }
+  ]
+}
